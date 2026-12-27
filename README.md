@@ -2,11 +2,11 @@
 
 The staff app for **Gym Mate** (branded **Fitness Freaks**). Admins sign in to browse and search members, exercises and equipment, remove outdated exercises and equipment, and send push notifications to members. Members use the companion app, **[gym_mate](https://github.com/Moinvyrn/gym_mate)**. Both apps share one Firebase project.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-Firestore%20%7C%20Auth%20%7C%20FCM-FFCA28?logo=firebase&logoColor=black)
-![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-lightgrey)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Flutter](.github/badges/flutter.svg)
+![Dart](.github/badges/dart.svg)
+![Firebase](.github/badges/firebase-firestore-auth-fcm.svg)
+![Platform](.github/badges/platform-android-ios.svg)
+![License](.github/badges/license-mit.svg)
 
 ![Gym Mate project cover](docs/media/cover.webp)
 
