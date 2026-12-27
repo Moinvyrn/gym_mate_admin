@@ -57,7 +57,11 @@ flutter pub get
 flutter run
 ```
 
-To use your own Firebase project, run `flutterfire configure` to regenerate `lib/firebase_options.dart` and `android/app/google-services.json`. Data lives in `users`, `Equipments` and `Workouts/{gym|cardio|boxing}/exercises`. Sending notifications (`lib/services/send_notification.dart`) needs an OAuth token from service-account credentials for your project, and the project ID in the FCM URL.
+To use your own Firebase project, run `flutterfire configure` to regenerate `lib/firebase_options.dart` and `android/app/google-services.json`. Data lives in `users`, `Equipments` and `Workouts/{gym|cardio|boxing}/exercises`. Sending notifications (`lib/services/send_notification.dart`) needs service-account credentials for your project, and the project ID in the FCM URL. The credentials are never stored in the repo; pass them at build time:
+
+```bash
+flutter run --dart-define=SERVICE_ACCOUNT_JSON="$(cat service-account.json)"
+```
 
 ## Team
 
