@@ -10,6 +10,10 @@ The staff app for **Gym Mate** (branded **Fitness Freaks**). Admins sign in to b
 
 ![Gym Mate project cover](docs/media/cover.webp)
 
+<img src="docs/media/demo.gif" alt="Admin home screen with the member list and a notification confirmation" width="260">
+
+*The animation above is an illustration built from the app's source code, with sample data.*
+
 *Gym Mate project cover. Member app screens and a demo are in the [gym_mate](https://github.com/Moinvyrn/gym_mate) README.*
 
 ## Features
